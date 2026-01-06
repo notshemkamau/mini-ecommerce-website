@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Sweet Crumbs Bakery</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<header>
+    <h1>Sweet Crumbs Bakery</h1>
+    <p id="greeting"></p>
+    <nav>
+        <a href="index.html">Products</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+        <span>Cart 🛒 <span id="cart-count">0</span></span>
+        <button id="theme-toggle">Toggle Theme</button>
+    </nav>
+</header>
+
+<main>
+    <section class="products">
+        <article class="product">
+            <img src="images/bread.jpg" alt="Bread">
+            <h3>Fresh Bread</h3>
+            <p>Soft and freshly baked.</p>
+            <p><strong>KSh 150</strong></p>
+            <button onclick="addToCart()">Add to Cart</button>
+        </article>
+    </section>
+</main>
+
+<footer>
+    <p>&copy; 2026 Sweet Crumbs Bakery</p>
+</footer>
+
+<script src="js/script.js"></script>
+</body>
+</html>

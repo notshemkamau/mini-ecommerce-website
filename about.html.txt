@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>About Us</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<header>
+    <h1>About Sweet Crumbs Bakery</h1>
+</header>
+
+<main>
+    <section>
+        <p>
+            Sweet Crumbs Bakery is a local business dedicated to providing
+            fresh, affordable, and delicious baked goods to the community.
+        </p>
+    </section>
+</main>
+
+<footer>
+    <p>&copy; 2026 Sweet Crumbs Bakery</p>
+</footer>
+</body>
+</html>
